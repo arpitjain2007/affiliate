@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact & Support | Rijksmuseum Tour Questions</title>
+    <meta
+      name="description"
+      content="Get in touch with questions about Rijksmuseum guided tours, choosing the right experience, or feedback about this affiliate site."
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">R</span>
+          <span class="logo-text">Rijksmuseum Tours</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+          <span></span>
+        </label>
+
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="tours.html">Tours</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Contact & support</p>
+          <h1>Ask a question or share feedback.</h1>
+          <p class="page-intro">
+            Use the form below to get in touch about tour recommendations, questions about this site, or
+            feedback on your experience.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="container contact-grid">
+          <div>
+            <h2>Send a message</h2>
+            <form class="contact-form">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option value="tour-advice">Help choosing a tour</option>
+                  <option value="booking-question">Question about an existing booking</option>
+                  <option value="affiliate">Affiliate / partnership</option>
+                  <option value="feedback">Site feedback</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Share details such as your travel dates, group size, and what kind of experience you're looking for."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn primary full-width">Send message (mockup)</button>
+              <p class="form-helper">
+                This is a static demo form for your affiliate site mockup. In a live setup, this would
+                connect to an email service or booking CRM.
+              </p>
+            </form>
+          </div>
+          <div>
+            <h2>Before you write</h2>
+            <ul class="about-list">
+              <li>
+                For urgent questions about an existing booking, please contact the tour operator directly
+                via your confirmation email.
+              </li>
+              <li>
+                For general Rijksmuseum information (opening hours, special exhibitions), check the
+                museum’s official website.
+              </li>
+              <li>
+                If you’re not sure which tour is best, share your dates, how much time you have, and what
+                kind of art or stories you’re most interested in.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo footer-logo">
+            <span class="logo-mark">R</span>
+            <span class="logo-text">Rijksmuseum Tours</span>
+          </div>
+          <p class="footer-copy">
+            Independent affiliate site connecting you with trusted Rijksmuseum tour operators in
+            Amsterdam.
+          </p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul class="footer-links">
+            <li><a href="tours.html">All tours</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact & support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Data & privacy</h4>
+          <p class="footer-copy">
+            This mockup does not store or process form submissions. For a real deployment, you’d connect
+            this form to a secure backend or form handling service.
+          </p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Rijksmuseum Tours (Independent Affiliate)</p>
+      </div>
+      <script src="assets/main.js"></script>
+    </footer>
+  </body>
+</html>
+
+
