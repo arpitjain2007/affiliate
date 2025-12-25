@@ -810,12 +810,22 @@ textarea {
 .footer-bottom {
   border-top: 1px solid rgba(148, 163, 184, 0.27);
   padding-top: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
 }
 
 .footer-bottom p {
   margin: 0;
   font-size: 0.78rem;
   color: var(--muted);
+}
+
+.visitor-counter {
+  font-size: 0.75rem;
+  opacity: 0.8;
 }
 
 @media (max-width: 880px) {
